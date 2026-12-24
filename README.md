@@ -1,46 +1,64 @@
-# ¡Hola! Soy Ousama 👋
+# Hola, soy Oussama Kassimi 👋
 
-### 👨‍💻 Sobre mí
-Soy estudiante de **Desarrollo de Aplicaciones Multiplataforma (DAM)** y **Técnico en Sistemas Microinformáticos y Redes (SMR)** graduado con **Matrícula de Honor** 🏆.
+Estudiante de desarrollo de software en Almería, España. Vengo de sistemas (SMR) y actualmente estoy terminando DAM y cursando el Curso de Especialización en Python (Máster FP). Me gusta entender lo que hay debajo: bases de datos, código limpio y herramientas que resuelvan problemas reales.
 
-Me apasiona el mundo del desarrollo de software sin olvidar mis raíces en sistemas. Tengo una visión completa: desde configurar el servidor (Linux/Windows) hasta crear la aplicación que corre en él (Java/JavaFX).
+## Sobre mí
 
----
+- **Grado Superior en Desarrollo de Aplicaciones Multiplataforma (DAM)** — IES Al-Ándalus (2024–2026)
+- **FP Grado Medio en Sistemas Microinformáticos y Redes (SMR)** — IES Campos de Níjar (2022–2024) · Matrícula de Honor
+- **Curso de Especialización en Desarrollo de Aplicaciones en Lenguaje Python (Máster FP)** — IES Al-Ándalus (2026–actualidad)
+- Actualmente en búsqueda de mi primera oportunidad profesional en desarrollo de software.
 
-### 🛠️ Arsenal Tecnológico
+## Tecnologías
 
-**Lenguajes y Desarrollo:**
-<p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaFX-4285F4?style=flat&logo=java&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white" />
-  <img src="https://img.shields.io/badge/Maven-C71A36?style=flat&logo=apachemaven&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%23-239120?style=flat&logo=c-sharp&logoColor=white" />
-  <img src="https://img.shields.io/badge/Unity-100000?style=flat&logo=unity&logoColor=white" />
-</p>
+**Lenguajes y desarrollo**
+- Java: POO, JavaFX, MVC, DAO, Maven
+- Python: en formación activa (Curso de Especialización, 2026–27)
+- SQL
+- Kotlin: nivel básico, proyectos de clase
 
-**Sistemas y Herramientas:**
-<p>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Windows-0078D6?style=flat&logo=windows&logoColor=white" />
-  <img src="https://img.shields.io/badge/VirtualBox-183A61?style=flat&logo=virtualbox&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat&logo=intellij-idea&logoColor=white" />
-</p>
+**Bases de datos**
+- MySQL
+- SQL Server
+- MongoDB Atlas
 
-**Software Empresarial (ERP):**
-<p>
-  <img src="https://img.shields.io/badge/Odoo-714B67?style=flat&logo=odoo&logoColor=white" />
-</p>
+**Herramientas y sistemas**
+- Git y GitHub
+- Linux y Windows
+- Docker (básico)
+- IntelliJ IDEA, VS Code
+- APIs REST, JSON y XML
 
----
+## Proyectos
 
-### 📜 Certificaciones y Logros
+### StudyBuddy Desktop — TFG de DAM
+Aplicación de escritorio para organizar sesiones de estudio, con rachas y misiones.
 
-<p>
-  <img src="https://img.shields.io/badge/Cisco-IT_Essentials-049fd9?style=for-the-badge&logo=cisco&logoColor=white" />
+- Java + JavaFX + MongoDB Atlas
+- Arquitectura MVC y patrón DAO
+- Comunicación en segundo plano para no bloquear la interfaz
+- Uso de asistentes de IA como herramienta de desarrollo y depuración
 
-  <img src="https://img.shields.io/badge/Linux-Essentials-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+[Ver repositorio](https://github.com/ousamaka/studybuddy)
 
-  <img src="https://img.shields.io/badge/SMR-Matrícula_de_Honor-gold?style=for-the-badge&logo=microsoftacademic&logoColor=black" />
-</p>
+### Taller Mecánico — Java
+Proyecto de clase con tres fuentes de datos intercambiables (XML, JSON y MongoDB) detrás de una interfaz y una fábrica.
+
+[Ver repositorio](https://github.com/ousamaka/TallerMecanicoJson)
+
+## Agentes de IA
+
+Actualmente experimento con agentes de código en local. Tengo montado un entorno personal con **OpenCode y DeepSeek**: cuatro agentes con roles separados que comparten memoria en Markdown, reglas y permisos de herramientas. Es un proyecto de aprendizaje, no un producto en producción.
+
+## Certificaciones y logros
+
+- IT Essentials — Cisco Networking Academy
+- Linux Essentials
+- JavaFX y GitHub/Markdown — OpenWebinars
+- Matrícula de Honor en SMR
+
+## Contacto
+
+- LinkedIn: [linkedin.com/in/ousamakassimi](https://www.linkedin.com/in/ousamakassimi/)
+- Email: ousamakassimi02@gmail.com
+- Almería, España
